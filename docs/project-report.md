@@ -4,14 +4,14 @@ Date: **2026-12-02**. Level 4 — Full-Stack Engineering. Product label: **Merid
 
 ## Delivery status
 
-**PARTIAL — implementation and all local verification passed; source publication and matching CI verification pending.** Personal learning remains pending. The project is not Completed.
+**Implemented — PASS for implementation, local verification and source publication with matching CI.** Personal learning remains pending. The project is not Completed.
 
 | Release evidence | State |
 | --- | --- |
-| Intended repository | `davidkairu1999/035-student-assessment-portal`; publication pending |
-| Verified application commit | Pending |
-| Matching successful workflow | Pending |
-| Portfolio/index integration | Pending; tracked separately in the consolidated batch report |
+| Public repository | [davidkairu1999/035-student-assessment-portal](https://github.com/davidkairu1999/035-student-assessment-portal) |
+| Verified application commit | [`7dd8c4651e6b5dfa759231a1000d82aa26e3d020`](https://github.com/davidkairu1999/035-student-assessment-portal/commit/7dd8c4651e6b5dfa759231a1000d82aa26e3d020) |
+| Matching successful workflow | [Full-stack verification — run 46960111371](https://github.com/davidkairu1999/035-student-assessment-portal/actions/runs/46960111371) |
+| Portfolio/index integration | At this application-release checkpoint: pending; tracked separately in the consolidated batch report |
 | Documentation review / walkthrough / independent change | Pending |
 
 ## Implementation and architecture
@@ -31,7 +31,7 @@ Only changed cells are bulk-saved in one transaction. Missing values are separat
 | Frontend quality/build/audit | `npm ci`, ESLint, strict TypeScript and production build passed; zero known npm vulnerabilities |
 | Actual browser workflows | Eight passed in 8.0 seconds on the final production build against actual HTTP/SQLite: synthetic setup/enrollment, score persistence, zero/missing denominators, exact report tables, changed-only bulk writes, rollback, dirty switches and recovery |
 | Responsive/accessibility/screenshots | 375/768/1440px passed keyboard, zero axe violations, no document overflow or page errors; all three actual screenshots visually reviewed |
-| Published source and matching CI | Pending |
+| Published source and matching CI | Passed at the verified application commit; all 56 remote file blobs matched, clean synchronized tree, successful CI logs confirm 90 backend / 44 frontend / eight browser tests and audits/package checks |
 
 No unexecuted check is claimed as passing. See [verification](verification.md) for evidence and [demonstration](demo.md) for reproducible workflows and actual screenshots. Captures show pristine seeded records before browser mutations. Independent implementation review covered explicit null semantics, shared pooled denominators, Decimal/BigInt rounding, class/roster relationships, bulk transactions and dirty/stale UI state; it is not a security certification.
 
@@ -50,4 +50,6 @@ No unexecuted check is claimed as passing. See [verification](verification.md) f
 
 The reserved challenge is **configurable assessment-category weights with an explicit missing-score policy and focused tests**. It remains unimplemented. Personal documentation review, walkthrough and independent change remain pending.
 
-Draft résumé evidence, supported by local verification: **Built a React/TypeScript and FastAPI synthetic assessment portal with SQLite roster boundaries, atomic bulk score entry, explicit missing-versus-zero semantics and consistent graded-point reports; verified it with 90 backend, 44 frontend and eight full-stack browser tests across three responsive widths.** Source release evidence is pending. Do not infer independently completed learning from the delivered implementation.
+Résumé evidence, supported by verified implementation and publication: **Built and published a React/TypeScript and FastAPI synthetic assessment portal with SQLite roster boundaries, atomic bulk score entry, explicit missing-versus-zero semantics and consistent graded-point reports; verified it with 90 backend, 44 frontend and eight full-stack browser tests across three responsive widths and successful CI.** Do not infer independently completed learning from the delivered implementation.
+
+The [release checkpoint](release.md) records the immutable application revision. The final documentation-checkpoint SHA and subsequent shared integration evidence belong in the consolidated batch report after their own verification.

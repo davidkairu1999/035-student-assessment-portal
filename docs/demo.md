@@ -22,7 +22,7 @@ Open `http://127.0.0.1:8035`. Synthetic Math Lab has three roster members and th
 6. Try a score above its assessment maximum or lower a maximum below an existing score. Inspect the validation error and unchanged persisted record.
 7. Use synthetic data only. Configurable category weighting remains the independent unimplemented challenge.
 
-The eight-test browser suite passed these workflows against the production frontend and actual API/database, including exact report-cell agreement, changed-cell bulk payloads, atomic rollback, dirty class switching, missing/zero semantics and recovery. The separate installed-wheel check verified persistence after a process restart. See [verification](verification.md) for measured scope. Source publication and matching CI verification remain pending.
+The eight-test browser suite passed these workflows against the production frontend and actual API/database, including exact report-cell agreement, changed-cell bulk payloads, atomic rollback, dirty class switching, missing/zero semantics and recovery. The separate installed-wheel check verified persistence after a process restart. See [verification](verification.md) for measured scope. The application is **Implemented**, with source publication and matching CI verified in the [release checkpoint](release.md). At that application-release checkpoint, portfolio/index integration was pending and tracked separately in the consolidated batch report; personal learning remains pending.
 
 ## Screenshots
 

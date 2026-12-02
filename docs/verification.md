@@ -1,6 +1,6 @@
 # Verification record
 
-Date: **2026-12-02**. All local verification passed. Source publication and matching CI verification remain pending. All fixtures are synthetic; tests use isolated local databases and no actual student records.
+Date: **2026-12-02**. **Implemented — local verification and source release PASS.** The published application commit has a matching successful CI run. All fixtures are synthetic; tests use isolated local databases and no actual student records.
 
 | Check | Actual result |
 | --- | --- |
@@ -48,8 +48,13 @@ Coverage measures executed code, not correctness. Dependency audits concern know
 
 | Release evidence | State |
 | --- | --- |
-| Public repository and ownership | Pending |
-| Verified application commit and matching CI | Pending |
-| Portfolio/index integration | Pending; tracked separately in the consolidated batch report |
+| Public repository and ownership | [davidkairu1999/035-student-assessment-portal](https://github.com/davidkairu1999/035-student-assessment-portal), verified public owner and `main` |
+| Verified application commit | [`7dd8c4651e6b5dfa759231a1000d82aa26e3d020`](https://github.com/davidkairu1999/035-student-assessment-portal/commit/7dd8c4651e6b5dfa759231a1000d82aa26e3d020); all 56 remote file blobs matched local source/screenshots, with a clean synchronized tree |
+| Matching successful CI | [Full-stack verification — run 46960111371](https://github.com/davidkairu1999/035-student-assessment-portal/actions/runs/46960111371) |
+| Portfolio/index integration | At this application-release checkpoint: pending; tracked separately in the consolidated batch report |
+
+The matching CI logs confirm 90 pytest tests (4.89 seconds), 44 Vitest tests and eight Playwright tests (11.8 seconds), clean dependency audits, package builds and installed-wheel verification. The 2.24-second backend and 8.0-second browser timings above describe separate local runs. See [release evidence](release.md) for the distinction between the verified application revision and this subsequent documentation checkpoint.
+
+CI used Python 3.12.16; local checks used 3.12.14. The pinned HTTPX TestClient stack emits a Starlette deprecation warning recommending httpx2; tests pass, and migration remains a maintenance limitation rather than a completed change.
 
 Personal review, walkthrough and independent category weighting remain pending.

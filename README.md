@@ -2,7 +2,7 @@
 
 Project 035 of Project 100, Level 4 — Full-Stack Engineering. A React/TypeScript and FastAPI gradebook for synthetic classes, fictional student identifiers, atomic score entry and reports backed by SQLite.
 
-All local verification passed: 90 backend tests, 44 frontend tests and eight real full-stack browser tests. Source publication and matching CI verification are pending. Personal documentation review, walkthrough and independent practice remain pending.
+**Implemented — local verification and source release PASS.** The published application passed 90 backend tests, 44 frontend tests and eight real full-stack browser tests, with matching successful CI. See the [verified release checkpoint](docs/release.md). Personal documentation review, walkthrough and independent practice remain pending; the project is not Completed.
 
 ## Install and run
 
