@@ -1,0 +1,338 @@
+{
+  "classes": [
+    {
+      "name": "Synthetic Math Lab",
+      "description": "Fictional gradebook demonstration only.",
+      "id": "c1",
+      "created_at": "2026-12-01T12:00:00+00:00"
+    },
+    {
+      "name": "Synthetic Science Lab",
+      "description": "Fictional gradebook demonstration only.",
+      "id": "c2",
+      "created_at": "2026-12-01T12:00:00+00:00"
+    }
+  ],
+  "students": [
+    {
+      "identifier": "SYN-001",
+      "id": "s1",
+      "created_at": "2026-12-01T12:00:00+00:00"
+    },
+    {
+      "identifier": "SYN-002",
+      "id": "s2",
+      "created_at": "2026-12-01T12:00:00+00:00"
+    },
+    {
+      "identifier": "SYN-003",
+      "id": "s3",
+      "created_at": "2026-12-01T12:00:00+00:00"
+    },
+    {
+      "identifier": "SYN-004",
+      "id": "s4",
+      "created_at": "2026-12-01T12:00:00+00:00"
+    },
+    {
+      "identifier": "SYN-005",
+      "id": "s5",
+      "created_at": "2026-12-01T12:00:00+00:00"
+    }
+  ],
+  "gradebook": {
+    "class": {
+      "name": "Synthetic Math Lab",
+      "description": "Fictional gradebook demonstration only.",
+      "id": "c1",
+      "created_at": "2026-12-01T12:00:00+00:00"
+    },
+    "students": [
+      {
+        "identifier": "SYN-001",
+        "id": "s1",
+        "created_at": "2026-12-01T12:00:00+00:00"
+      },
+      {
+        "identifier": "SYN-002",
+        "id": "s2",
+        "created_at": "2026-12-01T12:00:00+00:00"
+      },
+      {
+        "identifier": "SYN-003",
+        "id": "s3",
+        "created_at": "2026-12-01T12:00:00+00:00"
+      }
+    ],
+    "assessments": [
+      {
+        "title": "Fraction Check",
+        "max_points": 20,
+        "assessed_on": "2026-11-10",
+        "id": "a1",
+        "class_id": "c1",
+        "created_at": "2026-12-01T12:00:00+00:00"
+      },
+      {
+        "title": "Ratio Project",
+        "max_points": 40,
+        "assessed_on": "2026-11-17",
+        "id": "a2",
+        "class_id": "c1",
+        "created_at": "2026-12-01T12:00:00+00:00"
+      },
+      {
+        "title": "Algebra Exit",
+        "max_points": 10,
+        "assessed_on": "2026-11-24",
+        "id": "a3",
+        "class_id": "c1",
+        "created_at": "2026-12-01T12:00:00+00:00"
+      }
+    ],
+    "rows": [
+      {
+        "earned_points": 48,
+        "possible_points": 60,
+        "graded_count": 2,
+        "missing_count": 1,
+        "percentage": 80.0,
+        "student_id": "s1",
+        "identifier": "SYN-001",
+        "scores": [
+          {
+            "points": 18,
+            "assessment_id": "a1",
+            "max_points": 20
+          },
+          {
+            "points": 30,
+            "assessment_id": "a2",
+            "max_points": 40
+          },
+          {
+            "points": null,
+            "assessment_id": "a3",
+            "max_points": 10
+          }
+        ]
+      },
+      {
+        "earned_points": 8,
+        "possible_points": 30,
+        "graded_count": 2,
+        "missing_count": 1,
+        "percentage": 26.67,
+        "student_id": "s2",
+        "identifier": "SYN-002",
+        "scores": [
+          {
+            "points": 0,
+            "assessment_id": "a1",
+            "max_points": 20
+          },
+          {
+            "points": null,
+            "assessment_id": "a2",
+            "max_points": 40
+          },
+          {
+            "points": 8,
+            "assessment_id": "a3",
+            "max_points": 10
+          }
+        ]
+      },
+      {
+        "earned_points": 46,
+        "possible_points": 50,
+        "graded_count": 2,
+        "missing_count": 1,
+        "percentage": 92.0,
+        "student_id": "s3",
+        "identifier": "SYN-003",
+        "scores": [
+          {
+            "points": null,
+            "assessment_id": "a1",
+            "max_points": 20
+          },
+          {
+            "points": 36,
+            "assessment_id": "a2",
+            "max_points": 40
+          },
+          {
+            "points": 10,
+            "assessment_id": "a3",
+            "max_points": 10
+          }
+        ]
+      }
+    ],
+    "summary": {
+      "earned_points": 102,
+      "possible_points": 140,
+      "graded_count": 6,
+      "missing_count": 3,
+      "percentage": 72.86,
+      "student_count": 3,
+      "assessment_count": 3
+    }
+  },
+  "science": {
+    "class": {
+      "name": "Synthetic Science Lab",
+      "description": "Fictional gradebook demonstration only.",
+      "id": "c2",
+      "created_at": "2026-12-01T12:00:00+00:00"
+    },
+    "students": [
+      {
+        "identifier": "SYN-003",
+        "id": "s3",
+        "created_at": "2026-12-01T12:00:00+00:00"
+      },
+      {
+        "identifier": "SYN-004",
+        "id": "s4",
+        "created_at": "2026-12-01T12:00:00+00:00"
+      }
+    ],
+    "assessments": [
+      {
+        "title": "Model Investigation",
+        "max_points": 30,
+        "assessed_on": "2026-11-12",
+        "id": "a4",
+        "class_id": "c2",
+        "created_at": "2026-12-01T12:00:00+00:00"
+      }
+    ],
+    "rows": [
+      {
+        "earned_points": 24,
+        "possible_points": 30,
+        "graded_count": 1,
+        "missing_count": 0,
+        "percentage": 80.0,
+        "student_id": "s3",
+        "identifier": "SYN-003",
+        "scores": [
+          {
+            "points": 24,
+            "assessment_id": "a4",
+            "max_points": 30
+          }
+        ]
+      },
+      {
+        "earned_points": 0,
+        "possible_points": 0,
+        "graded_count": 0,
+        "missing_count": 1,
+        "percentage": null,
+        "student_id": "s4",
+        "identifier": "SYN-004",
+        "scores": [
+          {
+            "points": null,
+            "assessment_id": "a4",
+            "max_points": 30
+          }
+        ]
+      }
+    ],
+    "summary": {
+      "earned_points": 24,
+      "possible_points": 30,
+      "graded_count": 1,
+      "missing_count": 1,
+      "percentage": 80.0,
+      "student_count": 2,
+      "assessment_count": 1
+    }
+  },
+  "studentReport": {
+    "earned_points": 48,
+    "possible_points": 60,
+    "graded_count": 2,
+    "missing_count": 1,
+    "percentage": 80.0,
+    "class": {
+      "name": "Synthetic Math Lab",
+      "description": "Fictional gradebook demonstration only.",
+      "id": "c1",
+      "created_at": "2026-12-01T12:00:00+00:00"
+    },
+    "student": {
+      "identifier": "SYN-001",
+      "id": "s1",
+      "created_at": "2026-12-01T12:00:00+00:00"
+    },
+    "assessments": [
+      {
+        "assessment_id": "a1",
+        "title": "Fraction Check",
+        "max_points": 20,
+        "points": 18,
+        "percentage": 90.0
+      },
+      {
+        "assessment_id": "a2",
+        "title": "Ratio Project",
+        "max_points": 40,
+        "points": 30,
+        "percentage": 75.0
+      },
+      {
+        "assessment_id": "a3",
+        "title": "Algebra Exit",
+        "max_points": 10,
+        "points": null,
+        "percentage": null
+      }
+    ]
+  },
+  "assessmentReport": {
+    "earned_points": 18,
+    "possible_points": 40,
+    "graded_count": 2,
+    "missing_count": 1,
+    "percentage": 45.0,
+    "class": {
+      "name": "Synthetic Math Lab",
+      "description": "Fictional gradebook demonstration only.",
+      "id": "c1",
+      "created_at": "2026-12-01T12:00:00+00:00"
+    },
+    "assessment": {
+      "title": "Fraction Check",
+      "max_points": 20,
+      "assessed_on": "2026-11-10",
+      "id": "a1",
+      "class_id": "c1",
+      "created_at": "2026-12-01T12:00:00+00:00"
+    },
+    "students": [
+      {
+        "student_id": "s1",
+        "identifier": "SYN-001",
+        "points": 18,
+        "percentage": 90.0
+      },
+      {
+        "student_id": "s2",
+        "identifier": "SYN-002",
+        "points": 0,
+        "percentage": 0.0
+      },
+      {
+        "student_id": "s3",
+        "identifier": "SYN-003",
+        "points": null,
+        "percentage": null
+      }
+    ]
+  }
+}
